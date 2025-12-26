@@ -1,0 +1,28 @@
+{
+    "dataset_shape": [
+        393822,
+        6
+    ],
+    "label_distribution": {
+        "0": 118511,
+        "1": 135030,
+        "2": 29468,
+        "3": 54777,
+        "4": 43629,
+        "5": 12407
+    },
+    "text_length_stats": {
+        "mean_chars": 96.89920319332084,
+        "std_chars": 56.15935353916644,
+        "mean_words": 19.187506030643284,
+        "std_words": 11.04487315610785
+    },
+    "unique_words_stats": {
+        "sadness": 37644,
+        "joy": 45694,
+        "love": 22163,
+        "anger": 27368,
+        "fear": 23092,
+        "surprise": 13097
+    }
+}
